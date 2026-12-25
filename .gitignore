@@ -1,0 +1,4 @@
+data/
+.ipynb_checkpoints/
+train_tmp.csv
+test_predictions.csv
